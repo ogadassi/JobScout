@@ -21,7 +21,7 @@ Senior/lead/manager roles, pure sales/quota roles, hardware/electrical engineeri
 
 - IT Support Specialist at Ramat Gan Municipality, Apr 2025 - Jul 2026: hardware, OS and network issues for staff across a large organization; users, permissions, printers and core-system connectivity.
 - Customer Service Representative at Phoenix Insurance (general insurance), 2024 - 2025.
-- IDF, 2019 - 2022: bureau manager and assistant to the head of the casualty department; ran the command-and-control center during national emergencies.
+- IDF, 2019 - 2022: assistant in the bureau of the head of the casualty department (the head's schedule and meeting materials, training bureau staff); worked in the command-and-control center during national emergencies. Not a manager: never call it "bureau manager" or say Ohad "ran" the command center.
 - John Bryce Full-Stack course, graduated with honors; studying AI-Native Full-Stack & Architecture at 10x Developer (2026 - present).
 - Steelman: argument-training app (React Native, Expo, TypeScript, Supabase) with 744 practice questions.
 - AC Notification: geofenced smart-home control (Kotlin, Python Flask), 10 releases and 128 commits in two months, used daily.
